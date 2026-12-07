@@ -1,9 +1,9 @@
 {
-  "version": "1.0.59",
-  "file": "cherry-board-1.0.59.tar.gz",
-  "sha256": "b6cb3d5773a7f7aba79b8a7fb15f44e4b207053195c52856426accef996105c9",
-  "notes": "كريلون أذكى: لوحة مفاتيح إنجليزية (زر EN)، ويفهم الإجابات المكتوبة بحروف إنجليزية مثل amjad و barcelona و messi. وأسماء أكثر بكثير: ٢٤٣ اسم ولد و٢١٣ اسم بنت.",
-  "date": "2026-12-07T18:29:31.081Z",
+  "version": "1.0.60",
+  "file": "cherry-board-1.0.60.tar.gz",
+  "sha256": "7bf13aa58fbb9feb7784c7e45432372e9243ccc4e1ee31a05918db52d01f001e",
+  "notes": "كريلون: أكثر من ١١ ألف إجابة صحيحة بالعربي والإنجليزي — ٢٠٣٨ اسم ولد و١٨٩٥ اسم بنت، وكل دول العالم، وكلمات إنجليزية لكل الأسئلة (apple = تفاح، elephant = فيل، egypt = مصر).",
+  "date": "2026-12-07T18:42:51.994Z",
   "cloud": "https://cherry-os.salihj0aaglass.workers.dev",
   "packs": {
     "scratch": {
