@@ -1,0 +1,333 @@
+{
+ "versions": [
+  {
+   "version": "1.0.65",
+   "file": "cherry-board-1.0.65.tar.gz",
+   "sha256": "28d725598733d96ee785e20171627590e3bceb701c88a69925a52fbb73e45abc",
+   "notes": "العروض: كل حركات بوربوينت (49 دخول، 29 تأكيد، 49 خروج، 61 مسار حركة). فتح أي عرض (من الفلاش أو غيره) يبدأ العرض مباشرة بحركات النص وانتقالات الشرائح، وتظهر الانتقالات أيضاً عند تقليب الصفحات. الإعدادات ← التحديثات: اختر أي إصدار وثبّته بزر واحد، حتى الإصدار الأول.",
+   "date": "2026-12-15T22:19:26.878Z"
+  },
+  {
+   "version": "1.0.64",
+   "file": "cherry-board-1.0.64.tar.gz",
+   "sha256": "b0f457eef855393d9482e8611eeb4655258ac7bfc561405be247b26714959bc4",
+   "notes": "العروض التقديمية: كل انتقالات وحركات بوربوينت (دخول، تأكيد، خروج، مسارات) في الملفات الحقيقية وفي العروض التي تصنعها، وروابط تعمل إلى مواقع وإلى شرائح أخرى. المستندات: روابط إلى عناوين داخل المستند نفسه وإلى مواقع. كريلون: يوم جديد بعشرة أسئلة.",
+   "date": "2026-12-14T18:40:12.769Z"
+  },
+  {
+   "version": "1.0.63",
+   "file": "cherry-board-1.0.63.tar.gz",
+   "sha256": "386cb8f22fb58c97ed5399ac800b7aa6d3e5e1fdd18737426ebada658b9f815b",
+   "notes": "27 more Krillon questions (8 days of daily questions)",
+   "date": "2026-12-13T18:32:51+03:00"
+  },
+  {
+   "version": "1.0.62",
+   "file": "cherry-board-1.0.62.tar.gz",
+   "sha256": "0f64611f9adb773f07467a08fe5ffa731b46dc04060058bf8156e0290b09fbaf",
+   "notes": "Krillon daily questions, football every 3, even rounds",
+   "date": "2026-12-13T18:27:25+03:00"
+  },
+  {
+   "version": "1.0.61",
+   "file": "cherry-board-1.0.61.tar.gz",
+   "sha256": "11febefb130abc20f32b3d051d0fdeabc1db3f296470c5e1715a47ced4822ca6",
+   "notes": "Krillon ع key fixed; teachers can accept unknown answers",
+   "date": "2026-12-12T22:40:54+03:00"
+  },
+  {
+   "version": "1.0.60",
+   "file": "cherry-board-1.0.60.tar.gz",
+   "sha256": "7bf13aa58fbb9feb7784c7e45432372e9243ccc4e1ee31a05918db52d01f001e",
+   "notes": "Krillon accepts 11,000+ answers in Arabic and English",
+   "date": "2026-12-07T21:42:52+03:00"
+  },
+  {
+   "version": "1.0.59",
+   "file": "cherry-board-1.0.59.tar.gz",
+   "sha256": "b6cb3d5773a7f7aba79b8a7fb15f44e4b207053195c52856426accef996105c9",
+   "notes": "Krillon English keyboard, English-letter answers, more names",
+   "date": "2026-12-07T21:29:31+03:00"
+  },
+  {
+   "version": "1.0.58",
+   "file": "cherry-board-1.0.58.tar.gz",
+   "sha256": "f1e9e956f69462ec3a748726c04e08d831bdfda0c28cf769e665d4630114a196",
+   "notes": "English language option in Settings",
+   "date": "2026-12-07T21:21:45+03:00"
+  },
+  {
+   "version": "1.0.57",
+   "file": "cherry-board-1.0.57.tar.gz",
+   "sha256": "2e4ae0c73f9a701e7f4c208d4e0b0e1a76324b0cec5297600881e5eef55bdfad",
+   "notes": "solved-book answers go after their question, in bigger type",
+   "date": "2026-12-03T20:48:02+03:00"
+  },
+  {
+   "version": "1.0.56",
+   "file": "cherry-board-1.0.56.tar.gz",
+   "sha256": "0a297154d94ee24b010cd9319b0e9323a7102c71bfb2469d6d5390b47063b05c",
+   "notes": "fix Krillon football round (enter did nothing, white screen)",
+   "date": "2026-12-03T19:09:35+03:00"
+  },
+  {
+   "version": "1.0.55",
+   "file": "cherry-board-1.0.55.tar.gz",
+   "sha256": "9c5d9a27a83011803366068a3351ab538c3b0314cf5b54358ef2975bd3104fae",
+   "notes": "math game allows one wrong try per question, no hearts",
+   "date": "2026-12-02T23:56:09+03:00"
+  },
+  {
+   "version": "1.0.54",
+   "file": "cherry-board-1.0.54.tar.gz",
+   "sha256": "bb45231c2a8a313e84f6105793e9b527eba08c262066afeeb533554932e5b443",
+   "notes": "answers written on the page like solution sites; math game fixes",
+   "date": "2026-12-02T23:44:51+03:00"
+  },
+  {
+   "version": "1.0.53",
+   "file": "cherry-board-1.0.53.tar.gz",
+   "sha256": "f36ab15f64ae1c87fb1dd15d3a5b1860a5c4ae9900bc2d0c40db7161a5f67a17",
+   "notes": "solved math chapters 1-3, two-column answer placement",
+   "date": "2026-12-02T15:02:34+03:00"
+  },
+  {
+   "version": "1.0.52",
+   "file": "cherry-board-1.0.52.tar.gz",
+   "sha256": "39a11403c9639c853cafe958b43ddfe152db96738273176760cb323fe4d7bf97",
+   "notes": "Cherry Board 1.0.52: solved math chapter 1",
+   "date": "2026-12-02T06:05:05+03:00"
+  },
+  {
+   "version": "1.0.51",
+   "file": "cherry-board-1.0.51.tar.gz",
+   "sha256": "13ec3a904a1bba7291b041c666d687d7942417f6b5d030004de9804267c7999f",
+   "notes": "Cherry Board 1.0.51: solved لغتي book",
+   "date": "2026-12-02T05:55:36+03:00"
+  },
+  {
+   "version": "1.0.50",
+   "file": "cherry-board-1.0.50.tar.gz",
+   "sha256": "c5ec85d685b86fb11cb74b558b1657ce28183f03768adb2eed9138c57dd3a6cf",
+   "notes": "ordinary or solved book, send a book to Cherry",
+   "date": "2026-12-01T22:22:12+03:00"
+  },
+  {
+   "version": "1.0.49",
+   "file": "cherry-board-1.0.49.tar.gz",
+   "sha256": "43c65e6c607de017fc4efba1929aa7affe8291ea5afe66138c02eada88e469c9",
+   "notes": "keyboard anywhere, sb3 files, whole-book scan with OCR",
+   "date": "2026-11-30T23:06:25+03:00"
+  },
+  {
+   "version": "1.0.48",
+   "file": "cherry-board-1.0.48.tar.gz",
+   "sha256": "5a1a2aeb55a5a861f263e1e0c0f3b367fb7219617013a97819bd7e68b6803d33",
+   "notes": "one box per book question",
+   "date": "2026-11-30T22:19:38+03:00"
+  },
+  {
+   "version": "1.0.47",
+   "file": "cherry-board-1.0.47.tar.gz",
+   "sha256": "8ac2c9d9b1b6c2836b16ef957dbc77d1c327e450d892a835ae9fe10d0f746c14",
+   "notes": "doctor stays up and fixes sound/DNS, offline Scratch, Qubits",
+   "date": "2026-11-30T22:06:13+03:00"
+  },
+  {
+   "version": "1.0.46",
+   "file": "cherry-board-1.0.46.tar.gz",
+   "sha256": "84c28bc5d19439b061a1da703184ca77476cd353b6bb183e1040434f9dac537a",
+   "notes": "game X everywhere, freeze guard, antivirus, reports",
+   "date": "2026-11-26T12:25:55+03:00"
+  },
+  {
+   "version": "1.0.45",
+   "file": "cherry-board-1.0.45.tar.gz",
+   "sha256": "570bbc3dd89fd8f238e1494069944430ab1cadd46075ae3f53a9ec918d4d8939",
+   "notes": "start the stick by itself on boards that forget it",
+   "date": "2026-11-26T12:01:27+03:00"
+  },
+  {
+   "version": "1.0.44",
+   "file": "cherry-board-1.0.44.tar.gz",
+   "sha256": "f7285bb80f09bdc32934f89265bf1a232a6dac8a03b30ff6acad3b4b9ae1b2ef",
+   "notes": "more kinds of book questions",
+   "date": "2026-11-25T17:29:24+03:00"
+  },
+  {
+   "version": "1.0.43",
+   "file": "cherry-board-1.0.43.tar.gz",
+   "sha256": "1035a9996ffc4ff9dc4107a2c70c0e138fec2d198a5647d32d325b1755bff97f",
+   "notes": "tap any question in a book to answer it",
+   "date": "2026-11-25T15:51:59+03:00"
+  },
+  {
+   "version": "1.0.42",
+   "file": "cherry-board-1.0.42.tar.gz",
+   "sha256": "5a51f4bf0f1e9fc974e7c77abcfc7cb200d21570f8f7ad404896f3a37375f9f4",
+   "notes": "Cherry Board 1.0.42: 330 colourable flags, bars = the flag's own colours",
+   "date": "2026-11-25T15:36:37+03:00"
+  },
+  {
+   "version": "1.0.41",
+   "file": "cherry-board-1.0.41.tar.gz",
+   "sha256": "dc711637d3b9b86ea04096d5621b20dda143e75b3aadbb89689767bef7d6c0ee",
+   "notes": "Cherry Board 1.0.41: new game — colour the flag",
+   "date": "2026-11-25T15:28:26+03:00"
+  },
+  {
+   "version": "1.0.40",
+   "file": "cherry-board-1.0.40.tar.gz",
+   "sha256": "67c764cfb92104364081b009725ffb96470e47431a8ad704c251c9dba9856aaf",
+   "notes": "Cherry Board 1.0.40: Cherry Doctor, automatic pointer, board-camera plickers, لغتي worksheets",
+   "date": "2026-11-17T14:30:13+03:00"
+  },
+  {
+   "version": "1.0.39",
+   "file": "cherry-board-1.0.39.tar.gz",
+   "sha256": "db9bdaf6338e8714e7e6e0276fbdb90bb3384a61b84aab5e7ee4df705c16a5ef",
+   "notes": "Cherry Board 1.0.39: fix boards stuck on the start screen (1.0.33-1.0.38 shipped an empty apps.js)",
+   "date": "2026-11-17T14:17:30+03:00"
+  },
+  {
+   "version": "1.0.38",
+   "file": "cherry-board-1.0.38.tar.gz",
+   "sha256": "1c859c5e1db12eae83c8e75c93eccaef30fa91ca1ec984eea1203e0e0b4e8260",
+   "notes": "Cherry Board 1.0.38: sturdier PDF worksheet reading",
+   "date": "2026-11-16T20:41:23+03:00"
+  },
+  {
+   "version": "1.0.37",
+   "file": "cherry-board-1.0.37.tar.gz",
+   "sha256": "4a2662a536474f59cfadb7f229b578793dad53c67ddc7934e1798ef74cefd04d",
+   "notes": "Cherry Board 1.0.37: PDF worksheets",
+   "date": "2026-11-16T20:35:24+03:00"
+  },
+  {
+   "version": "1.0.36",
+   "file": "cherry-board-1.0.36.tar.gz",
+   "sha256": "8a1c4aca2bca7b38e9c74de80ac189daf1818d32d20e371a39504f893fea0858",
+   "notes": "Cherry Board 1.0.36: one plickers card per A4 page",
+   "date": "2026-11-16T20:23:10+03:00"
+  },
+  {
+   "version": "1.0.35",
+   "file": "cherry-board-1.0.35.tar.gz",
+   "sha256": "84b5d11f96fd4a1fca3c2d15e9e75d35d684f22ad98ba812d484f845b5c52316",
+   "notes": "Cherry Board 1.0.35: USB files from any boot media, stick starts by itself",
+   "date": "2026-11-16T20:18:59+03:00"
+  },
+  {
+   "version": "1.0.34",
+   "file": "cherry-board-1.0.34.tar.gz",
+   "sha256": "e751ec2dc77d3df487414db549d41a5a20e4337fb153dbfa4d4226a9115f42d2",
+   "notes": "Cherry Board 1.0.34: school passwords",
+   "date": "2026-11-15T22:51:08+03:00"
+  },
+  {
+   "version": "1.0.33",
+   "file": "cherry-board-1.0.33.tar.gz",
+   "sha256": "80278174c4b7f007a9f0dd20bf20831dbc8c62f605b862922be30293cbc6524b",
+   "notes": "Cherry Board 1.0.33: plickers school accounts + worksheet reader",
+   "date": "2026-11-15T22:45:43+03:00"
+  },
+  {
+   "version": "1.0.32",
+   "file": "cherry-board-1.0.32.tar.gz",
+   "sha256": "bdb4ec3b31772d5ac4f6b91c13513d7cf72ce3abe2142af452d5ce6bace7d7a3",
+   "notes": "Cherry Board 1.0.32: cherry plickers community",
+   "date": "2026-11-15T17:03:55+03:00"
+  },
+  {
+   "version": "1.0.31",
+   "file": "cherry-board-1.0.31.tar.gz",
+   "sha256": "3d77b63001512ed1bb39576a5160beca4f95e9dfe0280b4e52d0ffbf915d41bb",
+   "notes": "Cherry Board 1.0.31: cherry plickers from anywhere",
+   "date": "2026-11-15T16:57:02+03:00"
+  },
+  {
+   "version": "1.0.30",
+   "file": "cherry-board-1.0.30.tar.gz",
+   "sha256": "fb2b339f0c6fca6ab2ca119cdefd10d2d5df7679b627635c1b18960e16168e2a",
+   "notes": "board 1.0.30 — plickcherry.local instead of an IP address",
+   "date": "2026-11-15T16:33:42+03:00"
+  },
+  {
+   "version": "1.0.29",
+   "file": "cherry-board-1.0.29.tar.gz",
+   "sha256": "a0670c5ad1c03dc7262c4a8dee736bd0c47a0c54e1953e0fce5c6d2ac7ea6867",
+   "notes": "board 1.0.29 — cherry plickers, and no mouse pointer on the board",
+   "date": "2026-11-13T11:23:41+03:00"
+  },
+  {
+   "version": "1.0.28",
+   "file": "cherry-board-1.0.28.tar.gz",
+   "sha256": "7c36c78db8873c309ba018cf7920069d0c5778724f56ad7eaca3b76e516db4fe",
+   "notes": "board 1.0.28 — copy Cherry Board to another flash drive from Settings",
+   "date": "2026-11-13T10:52:13+03:00"
+  },
+  {
+   "version": "1.0.27",
+   "file": "cherry-board-1.0.27.tar.gz",
+   "sha256": "b248e0df43a27dbcfb341c55628258a8df135f7fffbc07e4fd7add0652ba68e0",
+   "notes": "board 1.0.27 — Cherry Board is the machine's main system, Windows is a button",
+   "date": "2026-11-12T15:13:43+03:00"
+  },
+  {
+   "version": "1.0.26",
+   "file": "cherry-board-1.0.26.tar.gz",
+   "sha256": "8aaceb12d5dee6b1f0f0a569cb76e5d2d2e2166ad9311beea279a3bad8e16fcb",
+   "notes": "board 1.0.26 — faster start, no red screen, and a way out of a stuck screen",
+   "date": "2026-11-12T15:07:46+03:00"
+  },
+  {
+   "version": "1.0.25",
+   "file": "cherry-board-1.0.25.tar.gz",
+   "sha256": "1a397fe2e97e66848a51eb487b1b8686383ef9fc572a956b4d883bc438fccfc2",
+   "notes": "board 1.0.25 — الحساب: duo mode",
+   "date": "2026-11-10T22:06:30+03:00"
+  },
+  {
+   "version": "1.0.24",
+   "file": "cherry-board-1.0.24.tar.gz",
+   "sha256": "f94fd6be05ef0a84ea59f494cf41fc0e40e20acd27d1b3cf9177dbbb742c6564",
+   "notes": "board 1.0.24 — new game: الحساب (Arithmetic), plus a second games page",
+   "date": "2026-11-10T21:29:35+03:00"
+  },
+  {
+   "version": "1.0.23",
+   "file": "cherry-board-1.0.23.tar.gz",
+   "sha256": "b88b398770388afcac8b96b2a08ebb7ff723bb3f78ac9334dba22fd9564eba65",
+   "notes": "board 1.0.23 — new game: الأعلام (flags)",
+   "date": "2026-11-10T18:30:16+03:00"
+  },
+  {
+   "version": "1.0.22",
+   "file": "cherry-board-1.0.22.tar.gz",
+   "sha256": "a0b17b8bc1a71ff1fc5720861fb2ca4d9ba83c67d1765ab30deca364b3466139",
+   "notes": "board 1.0.22 — Krillon answer banks to ~100 per category",
+   "date": "2026-11-10T18:20:59+03:00"
+  },
+  {
+   "version": "1.0.21",
+   "file": "cherry-board-1.0.21.tar.gz",
+   "sha256": "cc4dab2c5e2810c309d2cfda375099ed2f973c448a7a48c84f99f23c9f8ebd41",
+   "notes": "board 1.0.21 — Krillon: longer turns, forgiving spelling, secret answer bank",
+   "date": "2026-11-10T17:59:43+03:00"
+  },
+  {
+   "version": "1.0.20",
+   "file": "cherry-board-1.0.20.tar.gz",
+   "sha256": "411e606986be2dc2fdfdad2ecd69192899258957d9ba6f6568536c39452a758e",
+   "notes": "board 1.0.20 — Wordwall is our own game now",
+   "date": "2026-11-10T17:33:30+03:00"
+  },
+  {
+   "version": "1.0.19",
+   "file": "cherry-board-1.0.19.tar.gz",
+   "sha256": "fc76af3b0b017d8c103be7e93fc8ae9d4c833a850a9b14e75f11dc960f5822f1",
+   "notes": "Cherry Board 1.0.19",
+   "date": "2026-11-09T21:44:26+03:00"
+  }
+ ]
+}
